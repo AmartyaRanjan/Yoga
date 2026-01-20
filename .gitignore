@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+.DS_Store
+data/test_snapshots/
+data/test_memory/
+*.log
+venv/
+.vscode/
+.idea/

@@ -1,0 +1,15 @@
+{
+  "session_id": "test_session_123",
+  "start_time": 1768915571.0953925,
+  "end_time": null,
+  "asana_name": "Warrior II",
+  "stability_scores": [
+    0.9,
+    0.95,
+    0.92
+  ],
+  "hold_duration_seconds": 15.0,
+  "feedback_events": [],
+  "snapshots": [],
+  "fall_detected": false
+}

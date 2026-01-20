@@ -1,0 +1,9 @@
+[
+  {
+    "session_id": "test_session_123",
+    "timestamp": 1768915571.0953925,
+    "asana": "Warrior II",
+    "summary": "**MOCK REPORT**\nGreat job! (LLM not connected)\nData: \n        Asana: Warrior II\n        Duration: 15.0s...",
+    "stability_avg": 0.9233333333333333
+  }
+]

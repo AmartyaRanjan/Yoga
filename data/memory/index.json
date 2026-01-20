@@ -1,0 +1,16 @@
+[
+  {
+    "session_id": "80daba1b-0ab7-45de-87b5-65c14962d4cb",
+    "timestamp": 1768913981.4298086,
+    "asana": "Warrior II",
+    "summary": "**Yoga Session Report**\n\nBased on your data: \n        Asana: Warrior II\n        Duration: 0.0s\n        Avg Stability Score: 0.00 (1.0 is perfect)\n        Fall Detected: False\n        Feedback Events: 0\n        Snapshots taken: 0\n        Previous Context:\n        Recent Sessions:\n\n        \n\nGreat job keeping stability!",
+    "stability_avg": 0
+  },
+  {
+    "session_id": "9d87a511-ebd8-41ce-bf1e-472544a8a112",
+    "timestamp": 1768914034.818723,
+    "asana": "Warrior II",
+    "summary": "**Yoga Session Report**\n\nBased on your data: \n        Asana: Warrior II\n        Duration: 0.0s\n        Avg Stability Score: 0.00 (1.0 is perfect)\n        Fall Detected: False\n        Feedback Events: 0\n        Snapshots taken: 0\n        Previous Context:\n        Recent Sessions:\n- 1768913981.4298086: Stability 0.00. Notes: **Yoga Session Report**\n\nBased on your data: \n        Asana: Warrior II\n        Duration: 0.0s\n        Avg Stability Score: 0.00 (1.0 is perfect)\n        Fall Detected: False\n        Feedback Events: 0\n        Snapshots taken: 0\n        Previous Context:\n        Recent Sessions:\n\n        \n\nGreat job keeping stability!\n\n        \n\nGreat job keeping stability!",
+    "stability_avg": 0
+  }
+]
